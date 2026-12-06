@@ -60,13 +60,13 @@ Projeyi yerel ortamında çalıştırmak için aşağıdaki adımları takip ede
 ### 1. Projeyi klonla
 
 ```bash
-git clone https://github.com/furkan-culha/REPO-ADI.git
+git clone https://github.com/furkan-culha/ReactReduxPro.git
 ```
 
 ### 2. Proje klasörüne gir
 
 ```bash
-cd REPO-ADI
+cd ReactReduxPro
 ```
 
 ### 3. Bağımlılıkları yükle
